@@ -1,3 +1,5 @@
+```
+
 # NMEA Decoding #2: Construct NMEA Sentences
 # PrecAg Tech Class
 # by Aj.Tum, AE KMITL
@@ -17,3 +19,4 @@ while True:
 #            line = buffer.split(',')
 #            print(line)
             buffer = ''  # reset buffer
+```
