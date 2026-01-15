@@ -1,3 +1,4 @@
+```
 # NMEA Decoding #3: Extract NMEA data
 # PrecAg Tech Class
 # by Aj.Tum, AE KMITL
@@ -36,3 +37,4 @@ while True:
 
             if line[0] == '$GNVTG':
                 print('Vel: ', line[7], 'km/hr')
+```
