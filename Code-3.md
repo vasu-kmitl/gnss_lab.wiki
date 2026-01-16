@@ -5,7 +5,7 @@
 
 from machine import UART
 
-uart = UART(2, baudrate=38400, tx=17, rx=16)
+uart = UART(2, baudrate=9600, tx=17, rx=16)
 
 buffer = ''
 while True:
